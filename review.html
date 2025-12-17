@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Review Pengunjung — ChocoLand</title>
+  <meta name="description" content="Halaman review pengunjung ChocoLand.">
+  <link href="css/playfair-display.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/poppins.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/form.css">
+</head>
+<body class="page-about">
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="ChocoLand Home">
+        <span class="logo-emoji">🍫</span>
+        <span class="logo-text">ChocoLand</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="history.html" class="nav-link">Sejarah</a>
+        <a href="types.html" class="nav-link">Jenis</a>
+        <a href="process.html" class="nav-link">Proses</a>
+        <a href="facts.html" class="nav-link">Fakta</a>
+        <a href="review.html" class="nav-link ">Review</a>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero textured">
+      <div class="container">
+        <h1 class="section-title">Review Pengunjung</h1>
+        <p class="lead">Bagikan pendapatmu tentang ChocoLand. Suaramu membantu kami membuat situs ini semakin informatif dan menyenangkan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <h2 class="section-title">Tinggalkan Komentar</h2>
+
+        <form id="review-form" class="review-form">
+          <label>Nama</label>
+          <input type="text" id="name" required placeholder="Nama kamu">
+
+          <label>Komentar</label>
+          <textarea id="comment" rows="5" required placeholder="Tulis pendapatmu..."></textarea>
+
+          <button type="submit" class="btn-primary">Kirim Review</button>
+        </form>
+
+        <hr class="divider">
+
+        <h2 class="section-title">Komentar Pengunjung</h2>
+
+        <div id="review-list" class="review-list">
+          <!-- Review default -->
+          <div class="review-item">
+            <h4>Rivan</h4>
+            <p>Coklat ternyata punya sejarah panjang, sangat informatif!</p>
+          </div>
+
+          <div class="review-item">
+            <h4>Teressa</h4>
+            <p>Tampilan websitenya elegan, nyaman dibaca.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span id="year-about"></span> ChocoLand.</p>
+        <p class="muted">© <span id="year-about"></span> Achmad swan.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

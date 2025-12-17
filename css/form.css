@@ -1,0 +1,63 @@
+/* Form ulasan: mengatur layout form agar rapi secara vertikal,
+   memberi jarak antar elemen, warna latar lembut, padding, radius,
+   dan efek bayangan agar tampak seperti kartu. */
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: #fff6ee;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(62, 39, 35, 0.08);
+  margin-bottom: 2rem;
+}
+
+/* Input dan textarea: memastikan bentuknya konsisten,
+   memiliki padding, border halus, dan radius lembut untuk kenyamanan pengguna. */
+.review-form input,
+.review-form textarea {
+  padding: 0.8rem;
+  border: 1px solid #d3b8a3;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+/* Tombol submit: warna gelap khas tema,
+   tipografi tebal, mudah diklik, dengan radius yang sama agar konsisten. */
+.review-form .btn-primary {
+  padding: 0.8rem 1rem;
+  background: #4e2e1c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Efek hover tombol: mempercerah warna agar ada feedback interaksi. */
+.review-form .btn-primary:hover {
+  background: #6b3f28;
+}
+
+/* Daftar ulasan: tiap ulasan ditumpuk vertikal dan diberi jarak antar item. */
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Setiap item ulasan: dibuat seperti kartu,
+   dengan border kiri warna emas, padding nyaman, dan efek bayangan lembut. */
+.review-item {
+  background: #ffffff;
+  padding: 1.2rem;
+  border-left: 4px solid #c48a5b;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(62,39,35,0.05);
+}
+
+/* Judul nama reviewer: warna mengikuti tema dan diberi margin kecil. */
+.review-item h4 {
+  margin: 0 0 0.3rem 0;
+  color: #4e2e1c;
+}
